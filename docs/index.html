@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>C&amp;F Receipt Finder</title>
+<title>Receipt Finder Import</title>
 <style>
   *{box-sizing:border-box}
   html,body{height:100%;margin:0}
@@ -97,7 +97,7 @@
 
 <div id="appWrap">
   <div id="left">
-    <h2>🔎 C&amp;F Receipt Finder</h2>
+    <h2>🔎 Receipt Finder Import</h2>
     <div id="status">প্রস্তুত।</div>
 
     <details id="conn">
@@ -118,8 +118,8 @@
         <option value="all" selected>সব পূরণ করা ফিল্ড মিলতে হবে (AND)</option>
         <option value="any">যেকোনো একটি মিললেই হবে (OR)</option>
       </select></div>
-    <div><label>Url এর লিংক নাম্বার লিখুন</label><input id="startId" type="text" inputmode="numeric" dir="ltr" placeholder="যেমন: 9411427">
-    <small>সর্বনিম্ন 9411427 বা তার পরের লিংক নাম্বার দিতে হবে (ইংরেজি সংখ্যায়)</small></div>
+    <div><label>Url এর লিংক নাম্বার লিখুন</label><input id="startId" type="text" inputmode="numeric" dir="ltr" placeholder="যেমন: 5005476">
+    <small>সর্বনিম্ন 5005476 বা তার পরের লিংক নাম্বার দিতে হবে (ইংরেজি সংখ্যায়)</small></div>
     <div class="row">
       <div><label>একসাথে কয়টা</label><input id="par" type="number" value="1" min="1" max="1" readonly></div>
       <div><label>বিরতি (ms)</label><input id="delay" type="number" value="200" min="0"></div>
@@ -147,7 +147,7 @@
   // ===== পাসওয়ার্ড ও লগ কনফিগ =====
   const SHEET_API    = "https://script.google.com/macros/s/AKfycbwr9y8kGDAVmhJIuTRABRZKfeiw5c8fxAzI46AFRNTXaCWkft7dPT39m8u3vpEfnsc_lw/exec";
   const PRINT_BASE   = "http://122.152.50.54:81/cnf_final/final/cms/admin/?app=cnf-import&action=_print&ids=";
-  const MIN_START_ID = 9;
+  const MIN_START_ID = 5005476;
   const MAX_ATTEMPTS = 5;
   const LOCK_MINUTES = 10;
 
