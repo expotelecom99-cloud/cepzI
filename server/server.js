@@ -133,7 +133,7 @@ async function withRetry(fn, tries = 3) {
 const getHtml = (url) => withRetry(() => getHtmlOnce(url));
 
 // ---------- receipt parsing / matching ----------
-const receiptUrl = (id) => ADMIN_URL + '?app=cnf-export&action=_print&ids=' + id;
+const receiptUrl = (id) => ADMIN_URL + '?app=cnf-import&action=_print&ids=' + id;
 
 function decodeEntities(s) {
   return s
